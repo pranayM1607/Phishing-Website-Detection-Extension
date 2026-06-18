@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing Detection Extension</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 320px;
+            padding: 15px;
+            background: #f8fafc;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .header h2 {
+            margin: 0;
+            color: #1e293b;
+            font-size: 18px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .label {
+            font-weight: bold;
+            color: #475569;
+            margin-top: 10px;
+        }
+
+        .value {
+            color: #0f172a;
+            word-break: break-word;
+        }
+
+        .safe {
+            color: green;
+            font-weight: bold;
+        }
+
+        .danger {
+            color: red;
+            font-weight: bold;
+        }
+
+        .warning {
+            color: orange;
+            font-weight: bold;
+        }
+
+        #status {
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h2>🛡️ Phishing Detection Extension</h2>
+    </div>
+
+    <div class="card">
+
+        <div class="label">Current Website:</div>
+        <div id="website" class="value">Loading...</div>
+
+        <div class="label">Risk Level:</div>
+        <div id="risk" class="value">Checking...</div>
+
+        <div class="label">Confidence:</div>
+        <div id="confidence" class="value">--</div>
+
+        <div class="label">Checked At:</div>
+        <div id="time" class="value">--</div>
+
+    </div>
+
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
